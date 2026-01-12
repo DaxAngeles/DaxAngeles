@@ -1,5 +1,11 @@
-## Hi there 👋
+<!-- intro -->
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=35&duration=2500&pause=500&color=36F7C5&width=435&lines=Dax+Angeles;Java;C%23;Flutter;Dart;Web+%26+Mobile)](https://git.io/typing-svg)
+<p align="center">Hello! Greetings!</p>
 
+#
+
+<p align="center">
+A computer science student currently into Web and Mobile development!
 <!--
 **DaxAngeles/DaxAngeles** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
